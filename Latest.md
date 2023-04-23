@@ -1,5 +1,5 @@
 # Latest Autobuilds
 
-[win64-nonfree-shared-6.0](https://github.com/okazunori2013/FFmpeg-Builds/releases/download/autobuild-2023-04-22-12-44/ffmpeg-n6.0-17-g8f61cbf1b9-win64-nonfree-shared-6.0.zip)
+[win64-nonfree-shared-6.0](https://github.com/okazunori2013/FFmpeg-Builds/releases/download/autobuild-2023-04-23-12-44/ffmpeg-n6.0-17-g8f61cbf1b9-win64-nonfree-shared-6.0.zip)
 
-[win64-nonfree-shared](https://github.com/okazunori2013/FFmpeg-Builds/releases/download/autobuild-2023-04-22-12-44/ffmpeg-N-110344-g73ddcad990-win64-nonfree-shared.zip)
+[win64-nonfree-shared](https://github.com/okazunori2013/FFmpeg-Builds/releases/download/autobuild-2023-04-23-12-44/ffmpeg-N-110355-gb56aca9b42-win64-nonfree-shared.zip)
